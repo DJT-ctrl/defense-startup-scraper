@@ -1,0 +1,24 @@
+# Add or remove VC / investment firm portfolio URLs below (one URL per line).
+# Blank lines and lines starting with # are ignored.
+# If you omit https://, the script will add it automatically.
+
+# UK / Europe & NATO
+https://www.nif.fund/portfolio/
+https://www.md-one.com/investments
+https://www.join.capital/portfolio/
+https://vsquared.vc/portfolio
+https://www.keenventurepartners.com/portfolio
+https://expeditionsfund.com/portfolio
+https://bsv.ventures/portfolio.html
+https://www.faber.vc/portfolio/
+https://alpinespace.vc/
+
+# US / Global
+https://www.decisivepoint.com/portfolio
+https://www.harpoon.vc/portfolio
+https://shieldcap.com/
+https://starburst.aero/portfolio/
+https://starburst.aero/icda/portfolio-page/
+https://riot.vc/
+https://www.iqt.org/portfolio
+https://www.paladincapgroup.com/portfolio/
